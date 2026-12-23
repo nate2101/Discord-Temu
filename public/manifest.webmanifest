@@ -1,0 +1,25 @@
+{
+  "name": "Lyra",
+  "short_name": "Lyra",
+  "description": "Your server. Your rules. Every perk unlocked.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0c12",
+  "theme_color": "#0b0d13",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

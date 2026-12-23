@@ -1,0 +1,15 @@
+{
+  "name": "lyra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted Discord-style messenger where every perk is unlocked.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/server.mjs",
+    "dev": "node --watch server/server.mjs",
+    "check": "node --check public/core.js && node --check public/views.js && node --check public/chat.js && node --check public/voice.js && node --check public/app.js && node --check server/server.mjs && node --check server/db.mjs"
+  }
+}

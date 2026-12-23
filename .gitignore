@@ -1,0 +1,24 @@
+# Runtime data: SQLite database, uploads, logs, tunnel URL and PID
+data/
+
+# Vendored toolchains and downloaded binaries (JDK, Android SDK, cloudflared)
+tools/
+
+# Extracted WebView2 SDK (restore from NuGet before building the Windows client)
+clients/windows/webview2/
+
+# Android build outputs and generated config
+clients/android/build/
+clients/android/assets/
+
+# Android signing key — keep private
+clients/android/lyra.keystore
+
+# Dependencies and logs
+node_modules/
+*.log
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
